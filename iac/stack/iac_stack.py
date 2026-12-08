@@ -64,6 +64,7 @@ class IacStack(Stack):
             "DYNAMO_PARTITION_KEY": "PK",
             "DYNAMO_SORT_KEY": "SK",
             "REGION": Aws.REGION,
+            "CORS_ALLOW_ORIGIN": self.apigw_construct.cors_allow_origin,
             "USER_API_URL": os.environ.get("USER_API_URL"),
             "S3_BUCKET_NAME": self.s3_construct.bucket_spreadsheets.bucket_name,
             "FROM_EMAIL": os.environ.get("FROM_EMAIL"),
